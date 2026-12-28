@@ -4,12 +4,19 @@ import Script from "next/script";
 export const metadata = {
   title: "VGU Online Programs and Fees",
   description: "Online MBA, MCA, MA, BBA, BCA and BA from Vivekananda Global University, Jaipur.",
+  icons: {
+    icon: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+        {/* ── Favicon ── */}
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="shortcut icon" href="/favicon.ico" />
+
         {/* ── Google Tag Manager ── */}
         <Script
           src="https://www.googletagmanager.com/gtm.js?id=GTM-K58SGZFV"
