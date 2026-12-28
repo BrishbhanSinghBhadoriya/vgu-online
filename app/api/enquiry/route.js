@@ -32,7 +32,7 @@ export async function POST(req) {
       state: state || "Not specified",
       consent: true,
       status: "new",
-      source: "vgu-online website",
+      source: "vgu-google",
       createdAt: new Date(),
     };
     const { insertedId } = await enquiries.insertOne(doc);
