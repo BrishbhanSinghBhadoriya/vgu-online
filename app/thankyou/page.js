@@ -1,6 +1,5 @@
 import Link from "next/link";
 import Script from "next/script";
-import GoogleAdsConversion from "../components/GoogleAdsConversion";
 
 export const metadata = {
   title: "Thank You – VGU Online",
@@ -11,19 +10,26 @@ export default function ThankYouPage() {
   return (
     <div className="ty-page">
 
-      {/* ── GTM — Thank You Page specific ── */}
+      {/* ── Copy and paste this code between the head section of the Thank You Page ── */}
       <Script
+        async
         src="https://www.googletagmanager.com/gtm.js?id=GTM-K58SGZFV"
         strategy="afterInteractive"
       />
-      <Script id="gtm-ty-init" strategy="afterInteractive">{`
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
+      <Script id="gtm-ty-datalayer" strategy="afterInteractive">{`
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
       `}</Script>
 
-      {/* ── Google Ads Lead_Submit conversion — fires on mount ── */}
-      <GoogleAdsConversion />
+      {/* ── Event snippet for Lead_Submit conversion page ── */}
+      <Script id="gads-conversion" strategy="afterInteractive">{`
+gtag('event', 'conversion', {
+  'send_to': 'AW-18661444959/wKiRCPX_0NYdEN-avMJF',
+  'value': 1.0,
+  'currency': 'INR'
+});
+      `}</Script>
 
       {/* Header */}
       <header className="ty-header">

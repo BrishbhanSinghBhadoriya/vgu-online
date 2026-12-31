@@ -17,15 +17,17 @@ export default function RootLayout({ children }) {
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="shortcut icon" href="/favicon.ico" />
 
-        {/* ── Google Tag Manager ── */}
+        {/* ── GTM — Home / Landing Page ── */}
+        {/* Copy and paste this code between the head section of the home page */}
         <Script
+          async
           src="https://www.googletagmanager.com/gtm.js?id=GTM-K58SGZFV"
           strategy="afterInteractive"
         />
-        <Script id="gtm-init" strategy="afterInteractive">{`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
+        <Script id="gtm-datalayer" strategy="afterInteractive">{`
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
         `}</Script>
       </head>
       <body>{children}</body>

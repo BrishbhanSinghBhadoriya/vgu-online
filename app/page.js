@@ -214,8 +214,7 @@ export default function Home() {
               <p className="hero-sub">Get a Degree from VGU Online University</p>
               <p className="hero-info">Online Degree | Online Exams | 100% Placement Assistance</p>
               <div className="hero-btns">
-                <button className="btn-red" onClick={() => openPopup()}>Download Brochure</button>
-                <button className="btn-red" onClick={() => openPopup()}>Apply Now</button>
+     
               </div>
               <p className="admission-closing" onClick={() => openPopup()} style={{ cursor: "pointer" }}>
                 Admission Closing Soon.
